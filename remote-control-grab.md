@@ -1,0 +1,3 @@
+Welcome to the remote-control-grab wiki!
+It is a merging of radio remote control technology into single rope grab for handling bulk materials. It is particularly designed for operation with single-hook crane and ship crane, with reliable performance and easy operation procedure. The grab could be open at any position in the air.
+![](http://www.shbangding.com/uploads/allimg/170516/1-1F5161333100-L.jpg)
