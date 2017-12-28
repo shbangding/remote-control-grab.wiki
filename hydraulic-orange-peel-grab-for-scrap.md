@@ -1,0 +1,4 @@
+It is mainly designed for handling bulk materials in blocks, particles and irregular shapes, such as coke, pig iron, steel scrap, slag, garbage and rock etc.    
+It is widely used on ports, steel plants and garbage treatment plants, with tower cranes, ship unloaders, traveling cranes and other type of cranes. 
+The grab has its own hydraulic system, all key elements are imported well-known brands to ensure high performance of grab. It is simple in structure, easy operation. ([Shanghai Bangding Machienry Equipment Co.,Ltd.](http://www.shbangding.com))
+![](http://www.shbangding.com/uploads/allimg/170516/1-1F5161443220-L.jpg)
